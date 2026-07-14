@@ -6,6 +6,7 @@ await page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/lo
 await page.locator('input[name=username]').fill('Admin');
 await page.locator('input[name=password]').fill('admin123');
 await page.locator('button.oxd-button').click(); 
+console.log('Login successful');
 //const link:Locator = page.getByText('Leave');
 
 //await link.click();
