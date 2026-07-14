@@ -15,7 +15,7 @@ test('Verify Phone textbox', async ({ page }) => {
 
 
 
- test.only ('Check Sunday checkbox', async ({ page }) => {
+ test('Check Sunday checkbox', async ({ page }) => {
   await page.goto('https://testautomationpractice.blogspot.com/');
 
   const sun = page.getByLabel('Sunday');
